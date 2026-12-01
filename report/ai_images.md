@@ -17,7 +17,7 @@
 
   Các prompt "thêm" viết sau khi xem kết quả lượt trước: G1 lượt đầu không có cảnh trẻ bước ra từ sau xe buýt; G4 sương ra nhiều đường trống và prompt ngược sáng đầu tiên ra nhiều ảnh nhìn từ cầu vượt nên phải thêm `at eye level from inside a car`; G5 lượt đầu ra ảnh nhìn từ trên cao nên phải thêm `from car hood at eye level`.
 
-- Số ảnh sinh ra: 54 (tổng thời gian sinh 959 s; khoảng 17 s/ảnh).            Số ảnh giữ lại: 25 (G1 5; G2 4; G3 5; G4 6; G5 5). Loại 28 ảnh hỏng hoặc lạc kịch bản; 1 ảnh tốt không dùng (4014; bố cục giống 4013 và G4 đã đủ 6 ảnh).
+- Số ảnh sinh ra: 54 (tổng thời gian sinh 959 s; khoảng 17 s/ảnh). Số ảnh giữ lại: 25 (G1 5; G2 4; G3 5; G4 6; G5 5). Loại 28 ảnh hỏng hoặc lạc kịch bản; 1 ảnh tốt không dùng (4014; bố cục giống 4013 và G4 đã đủ 6 ảnh).
 
   | Ảnh nộp | Ảnh gốc (seed) |
   |---|---|
