@@ -290,7 +290,7 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 - Hiện trạng: Ngã tư có đèn tín hiệu và cây lớn bên trái; đèn đường lóa phía trên. Người chính trước xe buýt giữa trái. Không có xe khác. Mặt đường khô; không có mưa.
 - Nhận xét nhãn: Box bus (vis 0.98) và person sát. 8 xe và 2 người null. Giữ.
-- Cần cải thiện kịch bản: Thêm xe dừng chờ ở ngã tư và bật mưa.
+- Cần cải thiện kịch bản: Ở ngã tư có đèn tín hiệu nên spawn 3-5 xe dừng chờ đèn đỏ ở các hướng để có xe con và che khuất; tăng precipitation lên 70 và wetness 80 để mặt đường có phản chiếu; giảm cường độ đèn đường phía trên để bớt lóa vào camera.
 
 ## 30. f49a4e3a.png
 
